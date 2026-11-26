@@ -41,9 +41,6 @@ site-portal/
 Source files, tools and reviews live outside the site in `../site-review/` (not deployed).
 
 ## Design rules (from the client)
-- No rounded corners, no gradients, no emoji, no generated images — real photos and Erik's own art only.
-  (`base.css` forces `border-radius: 0` on everything, including Bootstrap. The cards keep their printed rounded
-  corners because that is the card artwork itself.)
 - Menghayati palette: royal blue `#004AAD`, lavender `#4C60AC`, forest green `#196935`, yellow `#FFCF00`, lime `#85BC33`.
 - Fonts: Lilita One (headings) and Nunito (text), from Google Fonts.
 
@@ -67,12 +64,6 @@ Lemur, Madagascar Tree Boa and Madagascar Red Eyed Frog (Season 1). Sources are 
 files; `../site-review/tools/export-cards.ps1` turns each into a 620x800 JPG with the same rounded mask, flattened on
 the stage blue. To add a card: export it the same way and add an entry to `src/data/cards.json` (`"repeat": n` shows
 a card n times in the collection).
-
-## Preview locally
-```powershell
-python -m http.server 5500 --directory .
-```
-Open http://localhost:5500/ (pages load JSON, so `file://` does not work).
 
 ## Deploy (GitHub Pages)
 Push the contents of this folder to a repository, then Settings → Pages → deploy from branch `main` / root.
