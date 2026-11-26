@@ -1,0 +1,49 @@
+{
+  "cards": [
+    {
+      "id": "humpback-whale",
+      "name": "Humpback Whale",
+      "meta": "Season 3 · Episode 2",
+      "front": "src/images/cards/whale-front.jpg",
+      "frontAlt": "Menghayati! Wildlife Kids Cards, Season 3 card: Humpback Whale. Super Duper Game Card.",
+      "back": "src/images/cards/whale-back.jpg",
+      "backAlt": "Card back. Common Name: Humpback whale. Scientific Name: Megaptera novaeangliae. Origin: Global. Habitat: Oceans. Diet: Fish and Krill. Status: Endangered Species. Super Duper Powers: We can eat 2000 lbs of fish every day! We migrate further than any marine mammal on our planet!"
+    },
+    {
+      "id": "belted-chameleon",
+      "name": "Belted Chameleon",
+      "meta": "Season 1 · Episode 1",
+      "front": "src/images/cards/chameleon-front.jpg",
+      "frontAlt": "Menghayati! Wildlife Kids Cards, Season 1 card: Belted Chameleon.",
+      "back": "src/images/cards/chameleon-back.jpg",
+      "backAlt": "Card back. Common Name: Belted Chameleon. Scientific Name: Frucifer balteus. Origin: Madagascar. Habitat: Rainforest. Diet: Insects. Status: Endangered Species. Super Duper Powers: We have projectile tongues as long as our bodies, to catch insects while we camouflage!!"
+    },
+    {
+      "id": "edwards-sifaka-lemur",
+      "name": "Edwards Sifaka Lemur",
+      "meta": "Season 1 · Episode 1",
+      "front": "src/images/cards/lemur-front.jpg",
+      "frontAlt": "Menghayati! Wildlife Kids Cards, Season 1 card: Edwards Sifaka Lemur.",
+      "back": "src/images/cards/lemur-back.jpg",
+      "backAlt": "Card back. Common Name: Edwards Sifaka Lemur. Scientific Name: Propithicus diadima edwardsi. Origin: Madagascar. Habitat: Rainforest. Diet: Insects/ fruits/ Leaves. Status: Endangered Species. Super Duper Powers: We can eat poison from millipedes and not get sick. Our troops are lead by females, who get to eat ripe fruit first!"
+    },
+    {
+      "id": "madagascar-tree-boa",
+      "name": "Madagascar Tree Boa",
+      "meta": "Season 1 · Episode 1",
+      "front": "src/images/cards/tree-boa-front.jpg",
+      "frontAlt": "Menghayati! Wildlife Kids Cards, Season 1 card: Madagascar Tree Boa.",
+      "back": "src/images/cards/tree-boa-back.jpg",
+      "backAlt": "Card back. Common Name: Madagascar Tree Boa. Scientific Name: Sanzinia madagascariesis. Origin: Madagascar. Habitat: Rainforest. Diet: Mammals. Status: Endangered Species. Super Duper Powers: We can stretch our jaws to swallow our food whole! We change color from red as babies, to green as adults!"
+    },
+    {
+      "id": "madagascar-red-eyed-frog",
+      "name": "Madagascar Red Eyed Frog",
+      "meta": "Season 1 · Episode 1",
+      "front": "src/images/cards/red-eyed-frog-front.jpg",
+      "frontAlt": "Menghayati! Wildlife Kids Cards, Season 1 card: Madagascar Red Eyed Frog.",
+      "back": "src/images/cards/red-eyed-frog-back.jpg",
+      "backAlt": "Card back. Common Name: Madagascar Red Eyed Frog. Scientific Name: Boophis luteus. Origin: Madagascar. Habitat: Rainforest. Diet: Insects. Status: Endangered Species. Super Duper Powers: We are poisonous if a predator attempts to eat us! Males of our kind use double vocal sacs to attract a mate."
+    }
+  ]
+}

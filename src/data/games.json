@@ -1,0 +1,48 @@
+{
+  "games": [
+    {
+      "id": "whale-encounter",
+      "name": "Whale Encounter",
+      "blurb": "Dive deep with the humpback whale!",
+      "image": "src/images/games/whale-encounter.jpg",
+      "imageAlt": "Whale Encounter: a humpback whale swims overhead in the VR ocean",
+      "play": "https://ninaji.github.io/eric-whale-episode/",
+      "playFinal": "https://games.edventureshow.com/whale-encounter/",
+      "apk": "https://games.edventureshow.com/apks/whale-encounter.apk",
+      "apkReady": false
+    },
+    {
+      "id": "whale-quiz",
+      "name": "Whale Quiz",
+      "blurb": "Test your knowledge about the humpback whale",
+      "image": "src/images/games/whale-quiz.jpg",
+      "imageAlt": "Whale Quiz: a quiz board with three answers floating in the ocean",
+      "play": "https://ninaji.github.io/ep0-test-mobile/",
+      "playFinal": "https://games.edventureshow.com/whale-quiz/",
+      "apk": "https://games.edventureshow.com/apks/whale-quiz.apk",
+      "apkReady": false
+    },
+    {
+      "id": "turtle-encounter",
+      "name": "Turtle Encounter",
+      "blurb": "Help the sea turtle!",
+      "image": "src/images/games/turtle-encounter.jpg",
+      "imageAlt": "Turtle Encounter: baby sea turtles crawl across the beach to the sea",
+      "play": "https://ninaji.github.io/Ep03-turtle/",
+      "playFinal": "https://games.edventureshow.com/turtle-encounter/",
+      "apk": "https://games.edventureshow.com/apks/turtle-encounter.apk",
+      "apkReady": false
+    },
+    {
+      "id": "whale-surf",
+      "name": "Whale Surf",
+      "blurb": "Swim and leap with the whale!",
+      "image": "src/images/games/whale-surf.jpg",
+      "imageAlt": "Whale Surf: the whale leaps out of the sea doing a trick",
+      "play": "https://ninaji.github.io/menghayati-whale-surf/",
+      "playFinal": "https://games.edventureshow.com/whale-surf/",
+      "apk": null,
+      "apkReady": false
+    }
+  ]
+}

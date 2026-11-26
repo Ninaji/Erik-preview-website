@@ -1,0 +1,84 @@
+/* ==========================================================================
+   cards.css — Wildlife Kids Cards stage (Pokémon TCG style) and collection
+   Card images are 620x800 JPGs flattened on --c-blue, so they sit on blue.
+   ========================================================================== */
+
+.card-stage { background: var(--c-blue); color: var(--c-white); }
+.cards-title img { width: min(360px, 70%); margin: 0 auto .4rem; }
+.cards-title .title-text { display: block; }
+
+.stage {
+  display: grid;
+  grid-template-columns: auto minmax(0, 400px) auto;
+  grid-template-areas: "prev main next";
+  align-items: center;
+  justify-content: center;
+  gap: clamp(.75rem, 3vw, 2.5rem);
+}
+.stage-prev { grid-area: prev; }
+.stage-next { grid-area: next; }
+.stage-main { grid-area: main; }
+
+.stage-arrow {
+  width: 56px; height: 56px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--c-yellow); color: var(--c-ink);
+  border: 3px solid var(--c-white);
+  cursor: pointer;
+}
+.stage-arrow:hover { background: var(--c-white); }
+.stage-arrow svg { width: 26px; height: 26px; }
+
+.stage-card { width: 100%; }
+.stage-caption { text-align: center; margin-top: 1.1rem; }
+.stage-caption .stage-name { font-family: var(--f-display); font-size: 1.7rem; color: var(--c-yellow); }
+.stage-caption .stage-meta { font-weight: 800; font-size: .95rem; }
+
+/* ---------- flip mechanics (click / tap / keyboard only) ---------- */
+.flip { perspective: 1600px; position: relative; }
+.flip-inner {
+  position: relative; display: block; width: 100%;
+  aspect-ratio: 620 / 800;
+  transform-style: preserve-3d;
+  transition: transform .6s ease;
+}
+.flip.is-flipped .flip-inner { transform: rotateY(180deg); }
+.flip-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.flip-face img { width: 100%; height: 100%; }
+.flip-back { transform: rotateY(180deg); }
+button.flip { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+.flip-badge {
+  position: absolute; right: -14px; bottom: 18%;
+  width: 48px; height: 48px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--c-yellow); color: var(--c-ink); border: 3px solid var(--c-white);
+}
+.flip-badge svg { width: 26px; height: 26px; }
+
+@media (prefers-reduced-motion: reduce) { .flip-inner { transition: none; } }
+
+/* ---------- collection (thumbnails pick the card shown on the stage) ---------- */
+.collection {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 150px));
+  justify-content: center;
+  gap: 1.1rem;
+  margin-top: 3rem;
+}
+.collection-item { padding: 0; background: none; cursor: pointer; border: 4px solid transparent; }
+.collection-item img { width: 100%; aspect-ratio: 620 / 800; }
+.collection-item:hover { border-color: var(--c-white); }
+.collection-item[aria-pressed="true"] { border-color: var(--c-yellow); }
+
+/* phones: the card gets the full width, arrows move under it */
+@media (max-width: 575.98px) {
+  .stage {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "main main" "prev next";
+    gap: 1rem;
+  }
+  .stage-prev { justify-self: end; }
+  .stage-next { justify-self: start; }
+  .flip-badge { right: 6px; }
+  .collection { grid-template-columns: repeat(auto-fit, minmax(90px, 104px)); gap: .6rem; }
+}
